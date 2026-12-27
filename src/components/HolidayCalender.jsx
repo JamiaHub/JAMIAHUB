@@ -12,6 +12,7 @@ const HolidayCalendar = ({ isOpen, onClose }) => {
   
   // Predefined holidays list
   const holidays = {
+    // 2026 Holidays
     "2026-01-26": true,
     "2026-02-15": true,
     "2026-03-03": true,
@@ -38,8 +39,32 @@ const HolidayCalendar = ({ isOpen, onClose }) => {
     "2026-11-08": true,
     "2026-11-24": true,
     "2026-12-25": true,
-    "2025-11-05": true,
-    "2025-12-25": true,
+    // 2027 Holidays
+    "2027-01-26": true,
+    "2027-03-05": true,
+    "2027-03-06": true,
+    "2027-03-10": true,
+    "2027-03-11": true,
+    "2027-03-23": true,
+    "2027-03-24": true,
+    "2027-03-26": true,
+    "2027-04-15": true,
+    "2027-04-19": true,
+    "2027-05-17": true,
+    "2027-05-18": true,
+    "2027-05-20": true,
+    "2027-06-16": true,
+    "2027-06-17": true,
+    "2027-07-27": true,
+    "2027-08-15": true,
+    "2027-08-25": true,
+    "2027-10-02": true,
+    "2027-10-09": true,
+    "2027-10-10": true,
+    "2027-10-29": true,
+    "2027-10-30": true,
+    "2027-11-14": true,
+    "2027-12-25": true,
   };
   
   const getDaysInMonth = (date) => {
